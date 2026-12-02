@@ -161,17 +161,17 @@ export DEBIAN_FRONTEND=noninteractive
 	gsettings-desktop-schemas lxrandr lxmenu-data lxterminal lxappearance \
 	network-manager-gnome gtk2-engines numix-gtk-theme gtk-theme-switch \
 	fonts-lato pcmanfm libfm-modules gpicview mousepad x11vnc pwgen \
-	xvkbd \
+	xvkbd pulseaudio alsa-utils pulseaudio-utils pavucontrol \
 	\
 	beep laptop-detect os-prober discover lshw-gtk hdparm smartmontools \
 	nmap time lvm2 gparted gparted-common gnome-disk-utility baobab gddrescue testdisk \
 	dosfstools ntfs-3g ntfs-3g-dev jfsutils \
 	smbclient cifs-utils nfs-common sshfs partclone pigz yad f2fs-tools \
-	exfat-fuse btrfs-progs \
+	exfat-fuse btrfs-progs ffmpeg ffmpegthumbnailer ffmpegthumbs libavcodec61 \
         firefox-esr firefox-esr-l10n-de firefox-esr-l10n-es-es firefox-esr-l10n-fr \
         firefox-esr-l10n-it firefox-esr-l10n-nl firefox-esr-l10n-pl firefox-esr-l10n-uk \
 	fonts-dejavu volumeicon-alsa exfatprogs locales keyboard-configuration timeshift \
-	mc gedit gnome-screenshot lxpolkit \
+	mc gedit gnome-screenshot lxpolkit micro \
 	\
 	nginx php-fpm php-cli $PKGS
 
