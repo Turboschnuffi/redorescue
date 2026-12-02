@@ -164,8 +164,8 @@ export DEBIAN_FRONTEND=noninteractive
 	xvkbd \
 	\
 	beep laptop-detect os-prober discover lshw-gtk hdparm smartmontools \
-	nmap time lvm2 gparted gnome-disk-utility baobab gddrescue testdisk \
-	dosfstools ntfs-3g jfsutils \
+	nmap time lvm2 gparted gparted-common gnome-disk-utility baobab gddrescue testdisk \
+	dosfstools ntfs-3g ntfs-3g-dev jfsutils \
 	smbclient cifs-utils nfs-common sshfs partclone pigz yad f2fs-tools \
 	exfat-fuse btrfs-progs \
         firefox-esr firefox-esr-l10n-de firefox-esr-l10n-es-es firefox-esr-l10n-fr \
