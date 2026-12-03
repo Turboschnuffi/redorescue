@@ -19,7 +19,7 @@
 
 set -e
 
-VER=6.2.13+
+VER=6.21.13+
 BASE=trixie
 ARCH=amd64
 ROOT=rootdir
@@ -161,7 +161,7 @@ export DEBIAN_FRONTEND=noninteractive
 	gsettings-desktop-schemas lxrandr lxmenu-data lxterminal lxappearance \
 	network-manager-gnome gtk2-engines numix-gtk-theme gtk-theme-switch \
 	fonts-lato pcmanfm libfm-modules gpicview mousepad x11vnc pwgen \
-	xvkbd pulseaudio alsa-utils pulseaudio-utils pavucontrol \
+	xvkbd pulseaudio alsa-utils pulseaudio-utils pavucontrol alsa-tools-gui \
 	\
 	beep laptop-detect os-prober discover lshw-gtk hdparm smartmontools \
 	nmap time lvm2 gparted gparted-common gnome-disk-utility baobab gddrescue testdisk \
