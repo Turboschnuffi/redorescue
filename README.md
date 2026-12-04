@@ -2,7 +2,7 @@
   <img src="assets/logo.png" alt="REDO rescue 6.2.13+ Logo" width="1000">
 </p>
 
-# REDO rescue 6.2.13+ (Debian 13 "Trixie" Community Fork)
+# REDO rescue (Debian 13 "Trixie" Community Fork)
 
 An updated, modern community fork of **Redo Rescue** based on **Debian 13 (Trixie)**.  
 This edition brings full hardware support for modern PCs while keeping reliable compatibility with older Legacy-BIOS machines.
