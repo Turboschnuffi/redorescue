@@ -163,7 +163,7 @@ export DEBIAN_FRONTEND=noninteractive
 	fonts-lato pcmanfm libfm-modules gpicview mousepad x11vnc pwgen \
 	xvkbd pulseaudio alsa-utils pulseaudio-utils pavucontrol alsa-tools-gui \
 	\
-	beep laptop-detect os-prober discover lshw-gtk hdparm smartmontools \
+	mpv beep laptop-detect os-prober discover lshw-gtk hdparm smartmontools \
 	nmap time lvm2 gparted gparted-common gnome-disk-utility baobab gddrescue testdisk \
 	dosfstools ntfs-3g ntfs-3g-dev jfsutils \
 	smbclient cifs-utils nfs-common sshfs partclone pigz yad f2fs-tools \
